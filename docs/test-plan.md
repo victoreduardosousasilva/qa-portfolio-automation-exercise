@@ -90,3 +90,9 @@ Validar a funcionalidade, usabilidade, navegação, validações e permissões d
 * Ter coberto todos os cenarios planejados no Postman.
 * Ter feito a automacao do fluxo completo pelo Playwright.
 * Toda a documentacao planejada versionada no GitHub.
+
+---
+
+## 7. UpdateBranchTest
+
+* Teste
